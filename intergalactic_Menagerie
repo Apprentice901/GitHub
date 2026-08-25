@@ -1,0 +1,12 @@
+public class Blueprint {
+    public String name;
+    private int level;
+
+    public Blueprint(String bpcatName) {
+        name = bpcatName;
+    }
+
+    public void setLevel(int bpLevel) {
+        level = bpLevel;
+    }
+}
