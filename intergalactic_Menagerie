@@ -1,12 +1,12 @@
-public class Blueprint { #Blueprint is used in this class
-    public String name; #This Instance variable is used as a string
-    private int level; #This Instance variable is used for integers (Whole Numbers)
+public class Blueprint {                      #Blueprint is used in this class
+    public String name;                       #This Instance variable is used as a string
+    private int level;                        #This Instance variable is used for integers (Whole Numbers)
 
-    public Blueprint(String bpcatName) { #This constructor is used to initiate the "Cat" name as a "String".
+    public Blueprint(String bpcatName) {      #This constructor is used to initiate the "Cat" name as a "String".
         name = bpcatName;
     }
 
-    public void setLevel(int bpLevel) { #This constructor is used to set the level (as an integer) keeping track of the Cat's chaos level
+    public void setLevel(int bpLevel) {       #This constructor is used to set the level (as an integer) keeping track of the Cat's chaos level
         level = bpLevel;
     }
 }
